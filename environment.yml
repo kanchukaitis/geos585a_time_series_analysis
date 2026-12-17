@@ -1,0 +1,25 @@
+# Conda environment for GEOS 585A Applied Time Series Analysis (Spring 2027)
+# Create:   conda env create -f environment.yml
+# Activate: conda activate geos585a
+# Update:   conda env update -f environment.yml --prune
+name: geos585a
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy
+  - scipy          # signal processing, spectra, filters, coherence, Lomb-Scargle periodogram
+  - pandas         # reading and organizing time series
+  - openpyxl       # lets pandas read Excel (.xlsx) files
+  - xarray         # labeled multi-dimensional data
+  - netcdf4        # reading netCDF files with xarray
+  - matplotlib
+  - seaborn        # distribution, box, and scatter-matrix plots
+  - statsmodels    # ACF/PACF, ARMA models, normality tests, regression diagnostics
+  - scikit-learn   # cross-validation for model validation
+  - pymannkendall  # Mann-Kendall trend tests and Sen's slope
+  - jupyterlab
+  - ipykernel      # lets VS Code run notebooks in this environment
+  - pip
+  - pip:
+      - dplpy      # Dendrochronology Program Library in Python (tree-ring file formats, spline detrending)
